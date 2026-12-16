@@ -25,7 +25,7 @@
     },
     "classes": [
       {
-        "name": "guerrero",
+        "name": "Guerrero",
         "hp-die": 8,
         "summary": "Luchador entrenado en el uso de todas las armas y armaduras. Resistente y eficaz en combate",
         "description": "**Armas:** Todas las armas\n**Armadura:** Todas las armaduras y escudos\n**Puntos de golpe:** 1d8 por nivel\n\n**Carguero.** Suma tu modificador de Constitución, si es positivo, a tus espacios de equipo.\n\n**Maestría con armas.** Elige un tipo de arma, como las espadas largas. Obtienes +1 al ataque y al daño con ese tipo de arma. Además, suma la mitad de tu nivel a estas tiradas (redondeando hacia abajo).\n\n**Temple.** Elige Fuerza o Destreza. Tienes ventaja en las pruebas de ese tipo para superar una fuerza opuesta, como abrir de una patada una puerta atascada (Fuerza) o zafarte de unas cadenas oxidadas (Destreza).",
@@ -49,7 +49,7 @@
         ]
       },
       {
-        "name": "clérigo",
+        "name": "Clérigo",
         "hp-die": 6,
         "summary": "Luchador y sanador, capaz de usar magia divina para apoyar a sus aliados",
         "description": "**Armas:** Garrote, ballesta, daga, maza, espada larga, bastón, martillo de guerra\n**Armadura:** Todas las armaduras y escudos\n**Puntos de golpe:** 1d6 por nivel\n\n**Idiomas.** Conoces el celestial, el diabólico o el primordial.\n\n**Deidad.** Elige un dios al que servir que coincida con tu alineamiento (ver Deidades, pág. 28). Tienes un símbolo sagrado de tu dios (no ocupa espacios de equipo).\n\n**Lanzamiento de conjuros.** Puedes lanzar los conjuros de sacerdote que conoces.\n\nConoces dos conjuros de nivel 1 de tu elección de la lista de conjuros de sacerdote de la pág. 51.\n\nCada vez que subes de nivel, eliges nuevos conjuros de sacerdote para aprender según la tabla de Conjuros de sacerdote conocidos.\n\n**Expulsar muertos vivientes.** Conoces el conjuro *expulsar muertos vivientes*. No cuenta para tu número de conjuros conocidos.",
@@ -79,17 +79,17 @@
         ]
       },
       {
-        "name": "ladron",
+        "name": "Ladron",
         "hp-die": 4,
         "summary": "Astuto y sigiloso, experto en el robo, la infiltración y los ataques sorpresa",
         "description": "**Armas:** Garrote, ballesta, daga, arco corto, espada corta\n**Armadura:** Armadura de cuero, cota de malla de mithral\n**Puntos de golpe:** 1d4 por nivel\n\n**Puñalada por la espalda.** Si golpeas a una criatura que no es consciente de tu ataque, infliges un dado de daño adicional del arma. Añade dados de daño del arma adicionales iguales a la mitad de tu nivel (redondeando hacia abajo).\n\n**Latrocinio.** Eres hábil en las artes del robo y llevas ocultas encima las herramientas necesarias del oficio (no ocupan espacios de equipo).\n\nEstás entrenado en las siguientes tareas y tienes ventaja en cualquier prueba relacionada:\n\n- Trepar\n- Moverte sigilosamente y esconderte\n- Disfrazarte\n- Encontrar y desactivar trampas\n- Tareas delicadas, como robar bolsillos y abrir cerraduras",
         "relevant-stats": {
           "fue": 5,
-          "des": 10,
+          "des": 12,
           "con": 0,
           "int": 3,
           "sab": 0,
-          "car": 7
+          "car": 5
         },
         "talents": [
           { "values": [2], "result": "Ventaja en las pruebas de iniciativa" },
@@ -109,15 +109,15 @@
         ]
       },
       {
-        "name": "mago",
+        "name": "Mago",
         "hp-die": 4,
         "summary": "Sabio y versátil, experto en el uso de la magia y el conocimiento arcano",
         "description": "****Armas:** Daga, bastón\n**Armadura:** Ninguna\n**Puntos de golpe:** 1d4 por nivel\n\n**Idiomas.** Conoces dos idiomas comunes adicionales y dos idiomas raros (ver pág. 32).\n\n**Aprender conjuros.** Puedes aprender de forma permanente un conjuro de mago de un pergamino de conjuro estudiándolo durante un día y superando una prueba de Inteligencia CD 15. Tanto si tienes éxito como si fallas, el pergamino de conjuro se gasta.\n\nLos conjuros que aprendes de esta forma no cuentan para tus conjuros conocidos.\n\n**Lanzamiento de conjuros.** Puedes lanzar los conjuros de mago que conoces.\n\nConoces tres conjuros de nivel 1 de tu elección de la lista de conjuros de mago (ver pág. 52).\n\nCada vez que subes de nivel, eliges nuevos conjuros de mago para aprender según la tabla de Conjuros de mago conocidos.\n\nPara lanzar conjuros de mago, consulta Lanzamiento de conjuros en la pág. 44.",
         "relevant-stats": {
           "fue": 0,
-          "des": 7,
+          "des": 5,
           "con": 5,
-          "int": 10,
+          "int": 12,
           "sab": 3,
           "car": 0
         },
@@ -142,7 +142,7 @@
         ]
       },
       {
-        "name": "explorador",
+        "name": "Explorador",
         "hp-die": 8,
         "summary": "Experto en la exploración, la supervivencia y el combate en entornos naturales",
         "description": "**Armas:** Daga, arco largo, espada larga, arco corto, espada corta, lanza, bastón\n**Armadura:** Armadura de cuero, cota de malla\n**Puntos de golpe:** 1d8 por nivel\n\n**Explorador.** Tienes ventaja en las pruebas relacionadas con:\n\n- Orientación\n- Rastreo\n- Supervivencia en la naturaleza\n- Sigilo\n- Animales salvajes\n\n**Herboristería.** Haz una prueba de INT para preparar un remedio herbal de tu elección. Si fallas, no puedes volver a preparar ese remedio hasta que descanses con éxito. Los remedios no usados caducan en 3 asaltos.\n\n- **CD 11 — Ungüento.** Cura 1 PG.\n- **CD 12 — Estimulante.** No puedes ser sorprendido durante 10 asaltos.\n- **CD 13 — Perdición del enemigo.** Obtienes VEN en ataques y daño contra un tipo de criatura de tu elección durante 1d6 asaltos.\n- **CD 14 — Restaurador.** Pone fin a un veneno o enfermedad.\n- **CD 15 — Curativo.** Equivale a una Poción de curación.",
@@ -172,7 +172,7 @@
         ]
       },
       {
-        "name": "bardo",
+        "name": "Bardo",
         "hp-die": 6,
         "summary": "Maestro de la música, la persuasión y el apoyo a sus aliados",
         "description": "**Armas:** Ballesta, daga, maza, arco corto, espada corta, lanza, bastón\n**Armadura:** Armadura de cuero, cota de malla, escudos\n**Puntos de golpe:** 1d6 por nivel\n\n**Idiomas.** Conoces cuatro idiomas comunes adicionales y un idioma raro.\n\n**Artes bárdicas.** Estás entrenado en oratoria, artes escénicas, saber y diplomacia. Tienes ventaja en las pruebas relacionadas.\n\n**Fascinar (Concentración).** Haz una prueba de CAR CD 12. Si tienes éxito, cautivas a todos los objetivos a distancia cercana cuyo NV sea igual o menor que 1 + la mitad de tu nivel (redondeando hacia abajo). Si fallas, sin contar las pruebas de concentración, no puedes volver a usar esto hasta que descanses.\n\n**Inspirar.** Cada día, puedes otorgar un número de fichas de suerte igual a tu modificador de Carisma (mín. 1).\n\n**Aficionado a la magia.** Puedes activar pergaminos de conjuro y varitas usando tu modificador de Carisma. Si fallas críticamente, tira en la tabla de percances de mago.\n\nEn lugar de hacer una tirada de talento, puedes elegir encontrar una varita aleatoria de sacerdote o de mago (tú decides de qué tipo).",
@@ -180,9 +180,9 @@
           "fue": 4,
           "des": 4,
           "con": 0,
-          "int": 7,
+          "int": 5,
           "sab": 0,
-          "car": 10
+          "car": 12
         },
         "talents": [
           {

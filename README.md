@@ -3,7 +3,7 @@
 An [Owlbear Rodeo](https://www.owlbear.rodeo) extension that automates Shadowdark character creation for everyone at the table.
 
 1. A player clicks **Crear**: rolls 6 × 3d6 for FUE, DES, CON, INT, SAB, CAR (rerolled until at least one is 14+), with modifiers.
-2. The player picks one of the top 4 suggested classes (ranked by the class's `relevant-stats`).
+2. The player picks one of the top 6 suggested classes (ranked by the class's `relevant-stats`).
 3. The extension rolls ancestry (d12), PG (hit die + CON modifier, minimum 1), talent (2d6), background (d20) and gold (2d6 × 5 po).
 
 Every player and the GM see the results in the panel's "Mesa" history, and get a notification when someone finishes a character. The GM has a configuration panel to enable/disable background tables and classes, and a button to clear the history.

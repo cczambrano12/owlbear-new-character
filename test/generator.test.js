@@ -128,11 +128,11 @@ test("talentFor maps a 2d6 total to its talent", () => {
 });
 
 test("generateCharacter lists enabled classes ranked, without rolling class things", () => {
-  const classes = ["a", "b", "c", "d", "e", "f"].map((name, i) => ({
+  const classes = ["a", "b", "c", "d", "e", "f", "g", "h"].map((name, i) => ({
     source: "S", name, data: { "relevant-stats": { fue: i, des: 1, con: 0, int: 0, sab: 0, car: 0 } },
   }));
   const c = generateCharacter(undefined, { classes });
-  assert.equal(c.classOptions.length, 4, "only the top 4 classes are offered");
+  assert.equal(c.classOptions.length, 6, "only the top 6 classes are offered");
   const best = Math.max(...classes.map((cls) => rankClasses(c.stats, [cls])[0].score));
   assert.equal(c.classOptions[0].score, best);
   assert.ok(c.classOptions.every((o, i) => i === 0 || c.classOptions[i - 1].score >= o.score));

@@ -102,9 +102,9 @@ export function talentFor(talents, total) {
  * Part 1 (button "Crear"): stats and the ranked list of
  * enabled classes for the player to choose from.
  * `classOptions` keeps only name/source/score (summaries are looked up in the
- * config when shown) and only the top `maxClassOptions` (4) are offered to the player.
+ * config when shown) and only the top `maxClassOptions` (6) are offered to the player.
  */
-export function generateCharacter(die = cryptoDie, { classes = [], maxClassOptions = 4 } = {}) {
+export function generateCharacter(die = cryptoDie, { classes = [], maxClassOptions = 6 } = {}) {
   // Steps 1–3: stats in order, with modifiers
   const { rolls, attempts } = rollStatSet(die);
   const stats = rolls.map((r, i) => ({

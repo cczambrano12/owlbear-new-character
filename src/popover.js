@@ -100,12 +100,10 @@ function renderEntry(entry) {
   return card;
 }
 
-/** Pending entries: the owner picks a class; everyone else sees a waiting note. */
+/** Pending entries: the owner picks a class; everyone else sees the options read-only. */
 function renderClassChoice(entry) {
   const options = entry.character.classOptions ?? [];
-  if (entry.playerId !== OBR.player.id) {
-    return el("div", "note waiting", "Eligiendo clase…");
-  }
+  if (entry.playerId !== OBR.player.id) return renderClassPreview(options);
   if (!options.length) {
     return el("div", "note", "No hay clases activas. Pide al GM que active alguna.");
   }
@@ -144,6 +142,26 @@ function renderClassChoice(entry) {
     completeCharacter(entry.id, options[selectedOption.get(entry.id)]).finally(() => (confirm.disabled = false));
   });
   return form;
+}
+
+/** What the rest of the table sees while a player is choosing: the ranked options and scores. */
+function renderClassPreview(options) {
+  const box = el("div", "class-choice");
+  box.append(el("div", "class-choice-title waiting", "Eligiendo clase…"));
+  if (!options.length) {
+    box.append(el("div", "note", "No hay clases activas."));
+    return box;
+  }
+  const list = el("ol", "class-preview");
+  options.forEach((option, i) => {
+    const item = el("li", "class-preview-item");
+    item.title = findClass(option.source, option.name)?.data.summary ?? "";
+    item.append(el("span", "class-name", option.name), el("span", "class-preview-score", formatModifier(option.score)));
+    if (i === 0) item.append(el("span", "badge", "Recomendada"));
+    list.append(item);
+  });
+  box.append(list);
+  return box;
 }
 
 function renderHistory(metadata) {
