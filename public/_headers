@@ -1,0 +1,3 @@
+# Owlbear Rodeo fetches manifest.json (and icons) from its own origin
+/*
+  Access-Control-Allow-Origin: *

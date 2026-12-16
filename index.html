@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Generador de personajes Shadowdark</title>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Generador de personajes</h1>
+        <button id="create" type="button" disabled>Crear</button>
+      </header>
+      <details id="settings" class="settings" hidden>
+        <summary>Configuración (GM)</summary>
+        <div id="settings-body"><p class="empty">Cargando…</p></div>
+      </details>
+      <div class="section-header">
+        <h2>Mesa</h2>
+        <button id="clear-history" class="text-button" type="button" hidden>Borrar historial</button>
+      </div>
+      <p id="empty" class="empty">Todavía no se ha creado ningún personaje.</p>
+      <ul id="history"></ul>
+    </main>
+    <footer class="footer-note">Los rasgos raciales y talentos no están aplicados</footer>
+    <script type="module" src="/src/popover.js"></script>
+  </body>
+</html>

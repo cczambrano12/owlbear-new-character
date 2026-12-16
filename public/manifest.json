@@ -1,0 +1,14 @@
+{
+  "name": "Generador de personajes Shadowdark",
+  "version": "0.1.0",
+  "manifest_version": 1,
+  "description": "Crea personajes de Shadowdark y comparte el resultado con toda la mesa.",
+  "background_url": "/background.html",
+  "action": {
+    "title": "Generador de personajes",
+    "icon": "/icon.svg",
+    "popover": "/",
+    "height": 600,
+    "width": 400
+  }
+}

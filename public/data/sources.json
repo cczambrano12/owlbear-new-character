@@ -1,0 +1,368 @@
+[
+  {
+    "source": "Reglas Base",
+    "backgrounds": {
+      "1": "Pillo",
+      "2": "Buscado",
+      "3": "Iniciado en culto",
+      "4": "Sindicato ladrón",
+      "5": "Desterrado",
+      "6": "Huérfano",
+      "7": "Aprendiz de Mago",
+      "8": "Joyero",
+      "9": "Herbalista",
+      "10": "Bárbaro",
+      "11": "Mercenario",
+      "12": "Navegante",
+      "13": "Acólito",
+      "14": "Soldado",
+      "15": "Guardabosque",
+      "16": "Explorador",
+      "17": "Juglar",
+      "18": "Académico",
+      "19": "Noble",
+      "20": "Cirujano"
+    },
+    "classes": [
+      {
+        "name": "guerrero",
+        "hp-die": 8,
+        "summary": "Luchador entrenado en el uso de todas las armas y armaduras. Resistente y eficaz en combate",
+        "description": "**Armas:** Todas las armas\n**Armadura:** Todas las armaduras y escudos\n**Puntos de golpe:** 1d8 por nivel\n\n**Carguero.** Suma tu modificador de Constitución, si es positivo, a tus espacios de equipo.\n\n**Maestría con armas.** Elige un tipo de arma, como las espadas largas. Obtienes +1 al ataque y al daño con ese tipo de arma. Además, suma la mitad de tu nivel a estas tiradas (redondeando hacia abajo).\n\n**Temple.** Elige Fuerza o Destreza. Tienes ventaja en las pruebas de ese tipo para superar una fuerza opuesta, como abrir de una patada una puerta atascada (Fuerza) o zafarte de unas cadenas oxidadas (Destreza).",
+        "relevant-stats": {
+          "fue": 10,
+          "des": 7,
+          "con": 8,
+          "int": 0,
+          "sab": 0,
+          "car": 0
+        },
+        "talents": [
+          { "values": [2], "result": "Maestría con tipo adicional de arma" },
+          { "values": [3, 4, 5, 6], "result": "+1 todos los ATK con arma" },
+          { "values": [7, 8, 9], "result": "+2 a #FUE, #DES o #CON" },
+          { "values": [10, 11], "result": "+1 CA con 1 tipo de armadura" },
+          {
+            "values": [12],
+            "result": "Cualquier talento o repartir +2 a STATs"
+          }
+        ]
+      },
+      {
+        "name": "clérigo",
+        "hp-die": 6,
+        "summary": "Luchador y sanador, capaz de usar magia divina para apoyar a sus aliados",
+        "description": "**Armas:** Garrote, ballesta, daga, maza, espada larga, bastón, martillo de guerra\n**Armadura:** Todas las armaduras y escudos\n**Puntos de golpe:** 1d6 por nivel\n\n**Idiomas.** Conoces el celestial, el diabólico o el primordial.\n\n**Deidad.** Elige un dios al que servir que coincida con tu alineamiento (ver Deidades, pág. 28). Tienes un símbolo sagrado de tu dios (no ocupa espacios de equipo).\n\n**Lanzamiento de conjuros.** Puedes lanzar los conjuros de sacerdote que conoces.\n\nConoces dos conjuros de nivel 1 de tu elección de la lista de conjuros de sacerdote de la pág. 51.\n\nCada vez que subes de nivel, eliges nuevos conjuros de sacerdote para aprender según la tabla de Conjuros de sacerdote conocidos.\n\n**Expulsar muertos vivientes.** Conoces el conjuro *expulsar muertos vivientes*. No cuenta para tu número de conjuros conocidos.",
+        "relevant-stats": {
+          "fue": 5,
+          "des": 5,
+          "con": 5,
+          "int": 0,
+          "sab": 10,
+          "car": 0
+        },
+        "talents": [
+          { "values": [2], "result": "Ventaja en 1 hechizo conocido" },
+          {
+            "values": [3, 4, 5, 6],
+            "result": "+1 ATK cuerpo a cuerpo o a distancia"
+          },
+          {
+            "values": [7, 8, 9],
+            "result": "+1 a pruebas de lanzamiento de conjuros"
+          },
+          { "values": [10, 11], "result": "+2 a #SAB o #CON" },
+          {
+            "values": [12],
+            "result": "Cualquier talento o repartir +2 a STATs"
+          }
+        ]
+      },
+      {
+        "name": "ladron",
+        "hp-die": 4,
+        "summary": "Astuto y sigiloso, experto en el robo, la infiltración y los ataques sorpresa",
+        "description": "**Armas:** Garrote, ballesta, daga, arco corto, espada corta\n**Armadura:** Armadura de cuero, cota de malla de mithral\n**Puntos de golpe:** 1d4 por nivel\n\n**Puñalada por la espalda.** Si golpeas a una criatura que no es consciente de tu ataque, infliges un dado de daño adicional del arma. Añade dados de daño del arma adicionales iguales a la mitad de tu nivel (redondeando hacia abajo).\n\n**Latrocinio.** Eres hábil en las artes del robo y llevas ocultas encima las herramientas necesarias del oficio (no ocupan espacios de equipo).\n\nEstás entrenado en las siguientes tareas y tienes ventaja en cualquier prueba relacionada:\n\n- Trepar\n- Moverte sigilosamente y esconderte\n- Disfrazarte\n- Encontrar y desactivar trampas\n- Tareas delicadas, como robar bolsillos y abrir cerraduras",
+        "relevant-stats": {
+          "fue": 5,
+          "des": 10,
+          "con": 0,
+          "int": 3,
+          "sab": 0,
+          "car": 7
+        },
+        "talents": [
+          { "values": [2], "result": "Ventaja en las pruebas de iniciativa" },
+          {
+            "values": [3, 4, 5, 6],
+            "result": "El ataque furtivo hace +1 dado de daño adicional"
+          },
+          { "values": [7, 8, 9], "result": "+2 a #FUE, #DES o #CAR" },
+          {
+            "values": [10, 11],
+            "result": "+1 todos los ATK cuerpo a cuerpo y a distancia"
+          },
+          {
+            "values": [12],
+            "result": "Cualquier talento o repartir +2 a STATs"
+          }
+        ]
+      },
+      {
+        "name": "mago",
+        "hp-die": 4,
+        "summary": "Sabio y versátil, experto en el uso de la magia y el conocimiento arcano",
+        "description": "****Armas:** Daga, bastón\n**Armadura:** Ninguna\n**Puntos de golpe:** 1d4 por nivel\n\n**Idiomas.** Conoces dos idiomas comunes adicionales y dos idiomas raros (ver pág. 32).\n\n**Aprender conjuros.** Puedes aprender de forma permanente un conjuro de mago de un pergamino de conjuro estudiándolo durante un día y superando una prueba de Inteligencia CD 15. Tanto si tienes éxito como si fallas, el pergamino de conjuro se gasta.\n\nLos conjuros que aprendes de esta forma no cuentan para tus conjuros conocidos.\n\n**Lanzamiento de conjuros.** Puedes lanzar los conjuros de mago que conoces.\n\nConoces tres conjuros de nivel 1 de tu elección de la lista de conjuros de mago (ver pág. 52).\n\nCada vez que subes de nivel, eliges nuevos conjuros de mago para aprender según la tabla de Conjuros de mago conocidos.\n\nPara lanzar conjuros de mago, consulta Lanzamiento de conjuros en la pág. 44.",
+        "relevant-stats": {
+          "fue": 0,
+          "des": 7,
+          "con": 5,
+          "int": 10,
+          "sab": 3,
+          "car": 0
+        },
+        "talents": [
+          {
+            "values": [2],
+            "result": "Fabricar 1 objeto mágico aleatorio Del tipo escogido"
+          },
+          {
+            "values": [3, 4, 5, 6, 7],
+            "result": "+2 a Inteligencia o +1 a las pruebas de lanzamiento de conjuros"
+          },
+          { "values": [8, 9], "result": "Ventaja en 1 hechizo conocido" },
+          {
+            "values": [10, 11],
+            "result": "Aprender 1 conjuro de mago adicional de cualquier nivel que puedas lanzar"
+          },
+          {
+            "values": [12],
+            "result": "Cualquier talento o repartir +2 a STATs"
+          }
+        ]
+      },
+      {
+        "name": "explorador",
+        "hp-die": 8,
+        "summary": "Experto en la exploración, la supervivencia y el combate en entornos naturales",
+        "description": "**Armas:** Daga, arco largo, espada larga, arco corto, espada corta, lanza, bastón\n**Armadura:** Armadura de cuero, cota de malla\n**Puntos de golpe:** 1d8 por nivel\n\n**Explorador.** Tienes ventaja en las pruebas relacionadas con:\n\n- Orientación\n- Rastreo\n- Supervivencia en la naturaleza\n- Sigilo\n- Animales salvajes\n\n**Herboristería.** Haz una prueba de INT para preparar un remedio herbal de tu elección. Si fallas, no puedes volver a preparar ese remedio hasta que descanses con éxito. Los remedios no usados caducan en 3 asaltos.\n\n- **CD 11 — Ungüento.** Cura 1 PG.\n- **CD 12 — Estimulante.** No puedes ser sorprendido durante 10 asaltos.\n- **CD 13 — Perdición del enemigo.** Obtienes VEN en ataques y daño contra un tipo de criatura de tu elección durante 1d6 asaltos.\n- **CD 14 — Restaurador.** Pone fin a un veneno o enfermedad.\n- **CD 15 — Curativo.** Equivale a una Poción de curación.",
+        "relevant-stats": {
+          "fue": 6,
+          "des": 6,
+          "con": 4,
+          "int": 9,
+          "sab": 0,
+          "car": 0
+        },
+        "talents": [
+          {
+            "values": [2],
+            "result": "Hace 1d12 de daño con el tipo de arma elegido"
+          },
+          {
+            "values": [3, 4, 5, 6],
+            "result": "+1 ATK y daño en ataques cuerpo a cuerpo o a distancia"
+          },
+          { "values": [7, 8, 9], "result": "+2 a #FUE, #DES o #INT" },
+          { "values": [10, 11], "result": "Ventaja en 1 remedio elegido" },
+          {
+            "values": [12],
+            "result": "Cualquier talento o repartir +2 a STATs"
+          }
+        ]
+      },
+      {
+        "name": "bardo",
+        "hp-die": 6,
+        "summary": "Maestro de la música, la persuasión y el apoyo a sus aliados",
+        "description": "**Armas:** Ballesta, daga, maza, arco corto, espada corta, lanza, bastón\n**Armadura:** Armadura de cuero, cota de malla, escudos\n**Puntos de golpe:** 1d6 por nivel\n\n**Idiomas.** Conoces cuatro idiomas comunes adicionales y un idioma raro.\n\n**Artes bárdicas.** Estás entrenado en oratoria, artes escénicas, saber y diplomacia. Tienes ventaja en las pruebas relacionadas.\n\n**Fascinar (Concentración).** Haz una prueba de CAR CD 12. Si tienes éxito, cautivas a todos los objetivos a distancia cercana cuyo NV sea igual o menor que 1 + la mitad de tu nivel (redondeando hacia abajo). Si fallas, sin contar las pruebas de concentración, no puedes volver a usar esto hasta que descanses.\n\n**Inspirar.** Cada día, puedes otorgar un número de fichas de suerte igual a tu modificador de Carisma (mín. 1).\n\n**Aficionado a la magia.** Puedes activar pergaminos de conjuro y varitas usando tu modificador de Carisma. Si fallas críticamente, tira en la tabla de percances de mago.\n\nEn lugar de hacer una tirada de talento, puedes elegir encontrar una varita aleatoria de sacerdote o de mago (tú decides de qué tipo).",
+        "relevant-stats": {
+          "fue": 4,
+          "des": 4,
+          "con": 0,
+          "int": 7,
+          "sab": 0,
+          "car": 10
+        },
+        "talents": [
+          {
+            "values": [2],
+            "result": "Ventaja en pruebas de actividades 'downtime' entre aventuras, excepto prodigar"
+          },
+          {
+            "values": [3, 4, 5, 6],
+            "result": "+1 ATK en ataques cuerpo a cuerpo y a distancia o +1 en pruebas de fascinar"
+          },
+          {
+            "values": [7, 8, 9],
+            "result": "+2 para repartir entre cualquier estadística"
+          },
+          {
+            "values": [10, 11],
+            "result": "+2 para las pruebas grupales de prodigar"
+          },
+          { "values": [12], "result": "Elegir cualquier talento" }
+        ]
+      }
+    ]
+  },
+  {
+    "source": "Diablerie",
+    "backgrounds": {
+      "1": "Hermitaño",
+      "2": "Paria",
+      "3": "Nacido de Madera",
+      "4": "Amnésico",
+      "5": "Embrujado",
+      "6": "Fugitivo",
+      "7": "Tocado por hadas",
+      "8": "Hijo de bruja",
+      "9": "Recolector",
+      "10": "Redentor",
+      "11": "Marcado",
+      "12": "Sacrificio",
+      "13": "Abandonado",
+      "14": "Caído",
+      "15": "Llamado",
+      "16": "Asceta",
+      "17": "Hijo de lobos",
+      "18": "Sanador",
+      "19": "Elegido",
+      "20": "Ancestro demonio"
+    },
+    "classes": [
+      {
+        "name": "Adepto",
+        "hp-die": 6,
+        "summary": "Sirviente de un patrón sobrenatural que le otorga poderes especiales",
+        "description": "**Armas:** Garrote, ballesta, daga, maza, espada larga\n**Armadura:** Armadura de cuero, cota de malla y escudos\n**Puntos de golpe:** 1d6 por nivel\n\n**Idiomas.** Conoces el celestial, el diabólico, el dracónico, el primordial o el silvano.\n\n**Patrón.** Elige un patrón al que servir (ver pág. 206). Tu patrón puede decidir retirarte los Dones del patrón que te ha concedido si lo disgustas.\n\nObtienes un nuevo Don del patrón en cada nivel par.\n\n**Don del patrón.** En el nivel 1, obtienes un talento aleatorio de Don del patrón según el patrón que hayas elegido (ver pág. 206).\n\nCada vez que obtengas una nueva tirada de talento, puedes elegir tirar en tu tabla de Dones del patrón en lugar de en la tabla de Talentos de brujo.",
+        "relevant-stats": {
+          "fue": 5,
+          "des": 5,
+          "con": 4,
+          "int": 4,
+          "sab": 3,
+          "car": 4
+        },
+        "talents": [
+          {
+            "values": [2],
+            "result": "Lanzar talento en la tabla de Dones de un patrón distinto. Regalo inesperado"
+          },
+          {
+            "values": [3, 4, 5, 6],
+            "result": "+1 a dos estadísticas distintas (+1 a cada una)"
+          },
+          {
+            "values": [7, 8, 9],
+            "result": "+1 en ataques cuerpo a cuerpo o a distancia"
+          },
+          {
+            "values": [10, 11],
+            "result": "Lanzar 2 veces en la tabla de Dones del patrón y elegir cuál tomar"
+          },
+          { "values": [12], "result": "Elegir cualquier talento o +2 para distribuir entre cualquier estadística" }
+        ]
+      },
+      {
+        "name": "Brujo",
+        "hp-die": 4,
+        "summary": "Conocedor de magia secreta canalizando energías sobrenaturales",
+        "description": "**Armas:** Daga, bastón\n**Armadura:** Armadura de cuero\n**Puntos de golpe:** 1d4 por nivel\n\n**Idiomas.** Conoces el diabólico, el primordial y el silvano.\n\n**Familiar.** Tienes un pequeño animal, como un cuervo, una rata o una rana, que te sirve con lealtad. Puede hablar el común.\n\nTu familiar puede ser el origen de los conjuros que lanzas. Trátalo como si fuera tú para determinar el alcance de los conjuros.\n\nSi tu familiar muere, puedes devolverlo a la vida sacrificando permanentemente 1d4 puntos de golpe.\n\n**Lanzamiento de conjuros.** Puedes lanzar los conjuros de bruja que conoces.\n\nConoces tres conjuros de nivel 1 de tu elección de la lista de conjuros de bruja (ver pág. 150).\n\nCada vez que subes de nivel, eliges nuevos conjuros de bruja para aprender según la tabla de Conjuros de bruja conocidos.\n\nUsas tu modificador de Carisma para lanzar conjuros de bruja. La CD es 10 + el nivel del conjuro.\n\nSi fallas una prueba de lanzamiento de conjuros, no puedes volver a lanzar ese conjuro hasta que completes un descanso.\n\nSi sacas un 1 natural en una prueba de lanzamiento de conjuros, también debes tirar en la tabla de Percances diabólicos correspondiente al nivel del conjuro.",
+        "relevant-stats": {
+          "fue": 0,
+          "des": 6,
+          "con": 5,
+          "int": 0,
+          "sab": 4,
+          "car": 10
+        },
+        "talents": [
+          {
+            "values": [2],
+            "result": "Lanzar talento en la tabla de Dones de un patrón distinto. Regalo inesperado"
+          },
+          {
+            "values": [3, 4, 5, 6],
+            "result": "+1 a dos estadísticas distintas (+1 a cada una)"
+          },
+          {
+            "values": [7, 8, 9],
+            "result": "+1 en ataques cuerpo a cuerpo o a distancia"
+          },
+          {
+            "values": [10, 11],
+            "result": "Lanzar 2 veces en la tabla de Dones del patrón y elegir cuál tomar"
+          },
+          { "values": [12], "result": "Elegir cualquier talento o +2 para distribuir entre cualquier estadística" }
+        ]
+      },
+      {
+        "name": "Caballero de San Ydris",
+        "hp-die": 6,
+        "summary": "Caballero malditos que abrazan la oscuridad para combatir el mal",
+        "description": "**Armas:** Todas las armas cuerpo a cuerpo, ballesta\n**Armadura:** Todas las armaduras y escudos\n**Puntos de golpe:** 1d6 por nivel\n\n**Idiomas.** Conoces el diabólico.\n\n**Posesión demoníaca.** 3 veces al día, obtienes un bonificador de +1 a tus tiradas de ataque y daño que dura 3 asaltos. Además, suma la mitad de tu nivel a los bonificadores (redondeando hacia abajo).\n\n**Lanzamiento de conjuros.** Puedes lanzar los conjuros de bruja que conoces (ver pág. 150).\n\nCada vez que subes de nivel, eliges nuevos conjuros de bruja para aprender según la tabla de Conjuros de bruja conocidos.\n\nUsas tu modificador de Carisma para lanzar conjuros de bruja. La CD es 10 + el nivel del conjuro.\n\nSi fallas una prueba de lanzamiento de conjuros, no puedes volver a lanzar ese conjuro hasta que completes un descanso.\n\nSi sacas un 1 natural en una prueba de lanzamiento de conjuros, también debes tirar en la tabla de Percances diabólicos correspondiente.",
+        "relevant-stats": {
+          "fue": 8,
+          "des": 5,
+          "con": 5,
+          "int": 0,
+          "sab": 0,
+          "car": 7
+        },
+        "talents": [
+          {
+            "values": [2],
+            "result": "El bonificador de la posesión demoníaca aumenta en +1"
+          },
+          {
+            "values": [3, 4, 5, 6],
+            "result": "+1 en ataques cuerpo a cuerpo o a distancia"
+          },
+          {
+            "values": [7, 8, 9],
+            "result": "+2 a #FUE, #DES o #CON"
+          },
+          {
+            "values": [10, 11],
+            "result": "+2 a #CAR o +1 a lanzamiento de conjuros"
+          },
+          { "values": [12], "result": "Elegir cualquier talento o +2 para distribuir entre cualquier estadística" }
+        ]
+      },
+      {
+        "name": "Caballero Verde",
+        "hp-die": 6,
+        "summary": "Guardianes de la naturaleza contra fuerzas demoniacas, destructivas o anti naturales",
+        "description": "**Armas:** Espada bastarda, ballesta, daga, gran hacha, mandoble, hacha de mano, lanza, bastón\n**Armadura:** Todas las armaduras y escudos\n**Puntos de golpe:** 1d6 por nivel\n\n**Deidad.** Tu deidad es Gede.\n\n**Idiomas.** Conoces el silvano.\n\n**Enraizado.** 3 veces al día, actívalo en tu turno. Anula todo el daño que recibas hasta que comience tu siguiente turno.\n\n**Lanzamiento de conjuros.** Puedes lanzar los conjuros de druida que conoces (ver pág. 166).\n\nCada vez que subes de nivel, eliges nuevos conjuros de druida para aprender según la tabla de Conjuros de druida conocidos.\n\nUsas tu modificador de Sabiduría para lanzar conjuros de druida. La CD es 10 + el nivel del conjuro.\n\nSi fallas una prueba de lanzamiento de conjuros, no puedes volver a lanzar ese conjuro hasta que completes un descanso. Si sacas un 1 natural en una prueba de lanzamiento de conjuros, no puedes volver a lanzar ese conjuro hasta que cumplas una penitencia según las exigencias de Gede.",
+        "relevant-stats": {
+          "fue": 8,
+          "des": 5,
+          "con": 5,
+          "int": 0,
+          "sab": 7,
+          "car": 0
+        },
+        "talents": [
+          {
+            "values": [2],
+            "result": "1/día, caminar dentro de un árbol y salir por otro árbol en distancia 'lejana'"
+          },
+          {
+            "values": [3, 4, 5, 6],
+            "result": "+1 en ataque y daño cuerpo a cuerpo o a distancia"
+          },
+          {
+            "values": [7, 8, 9],
+            "result": "+2 a #FUE, #DES o #CON"
+          },
+          {
+            "values": [10, 11],
+            "result": "+2 a #SAB o +1 a lanzamiento de conjuros"
+          },
+          { "values": [12], "result": "Elegir cualquier talento o +2 para distribuir entre cualquier estadística" }
+        ]
+      }
+    ]
+  }
+]
