@@ -237,12 +237,12 @@
         "summary": "Sirviente de un patrón sobrenatural que le otorga poderes especiales",
         "description": "**Armas:** Garrote, ballesta, daga, maza, espada larga\n**Armadura:** Armadura de cuero, cota de malla y escudos\n**Puntos de golpe:** 1d6 por nivel\n\n**Idiomas.** Conoces el celestial, el diabólico, el dracónico, el primordial o el silvano.\n\n**Patrón.** Elige un patrón al que servir (ver pág. 206). Tu patrón puede decidir retirarte los Dones del patrón que te ha concedido si lo disgustas.\n\nObtienes un nuevo Don del patrón en cada nivel par.\n\n**Don del patrón.** En el nivel 1, obtienes un talento aleatorio de Don del patrón según el patrón que hayas elegido (ver pág. 206).\n\nCada vez que obtengas una nueva tirada de talento, puedes elegir tirar en tu tabla de Dones del patrón en lugar de en la tabla de Talentos de brujo.",
         "relevant-stats": {
-          "fue": 5,
-          "des": 5,
-          "con": 4,
-          "int": 4,
-          "sab": 3,
-          "car": 4
+          "fue": 6,
+          "des": 6,
+          "con": 6,
+          "int": 6,
+          "sab": 6,
+          "car": 6
         },
         "talents": [
           {
